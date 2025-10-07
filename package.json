@@ -1,0 +1,29 @@
+{
+  "name": "desktopplayer",
+  "productName": "desktopPlayer",
+  "version": "1.0.0",
+  "description": "common desktop app to resize the image not using electron built in package.",
+  "keywords": [
+    "deskapp"
+  ],
+  "homepage": "https://github.com/Redwingshunt/desktopPlayer1#readme",
+  "bugs": {
+    "url": "https://github.com/Redwingshunt/desktopPlayer1/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Redwingshunt/desktopPlayer1.git"
+  },
+  "license": "MIT",
+  "author": "vaibhav",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "start":"electron ."
+  },
+  "dependencies": {
+    "electron": "^38.2.1",
+    "resize-img": "^2.0.0",
+    "toastify-js": "^1.12.0"
+  }
+}
